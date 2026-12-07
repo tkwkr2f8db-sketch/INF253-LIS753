@@ -13,7 +13,7 @@ body {
 /* Header and library identity */
 
 header {
-    background-color: #1f2833;
+    background-color: #878787;
     color: #c5c6c7;
     text-align: center;
     padding: 25px;
@@ -69,7 +69,7 @@ main {
 }
 
 section {
-    background-color: #1f2833;
+    background-color: #878787;
     padding: 25px;
     margin-bottom: 25px;
     border-radius: 10px;
@@ -119,7 +119,7 @@ li {
 
 button {
     background-color: #66fcf1;
-    color: #0b0c10;
+    color: #878787;
     font-family: inherit;
     font-size: 16px;
     font-weight: bold;
@@ -149,7 +149,7 @@ button:focus {
 /* Footer */
 
 footer {
-    background-color: #1f2833;
+    background-color: #878787;
     color: #c5c6c7;
     text-align: center;
     padding: 20px;
