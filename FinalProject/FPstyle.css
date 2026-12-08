@@ -1,15 +1,4 @@
 
-/* General page styling *
-body {
-    background-color: #0b0c10;
-    color: #F5F7FA;
-    font-family: "Segoe UI", Roboto, sans-serif;
-    font-size: 18px;
-    line-height: 1.6;
-    margin: 0;
-    padding: 0;
-}
-
 /* Header and library identity */
 
 header {
@@ -62,6 +51,15 @@ nav a:focus {
 }
 
 /* Main content */
+body {
+    background-color: #0b0c10;
+    color: #F5F7FA;
+    font-family: "Segoe UI", Roboto, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
 
 main {
     max-width: 1000px;
